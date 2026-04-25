@@ -1,0 +1,13 @@
+{
+  "name": "kurokan-bot",
+  "version": "1.0.0",
+  "description": "くろかん専用Discord Bot - Claude Codeツール実行承認管理",
+  "type": "module",
+  "main": "bot.mjs",
+  "scripts": {
+    "start": "node bot.mjs"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  }
+}
